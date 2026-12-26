@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Student Club</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+            <li class="nav-item"><a class="nav-link active" href="event-details.html">Event Details</a></li>
+            <li class="nav-item"><a class="nav-link" href="members.html">Members</a></li>
+            <li class="nav-item"><a class="nav-link" href="committees.html">Committees</a></li>
+            <li class="nav-item"><a class="nav-link" href="register.html">Event Registration</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-4">
+      <h1>Event Details</h1>
+      <p>Choose an event from the <a href="events.html">Events page</a> to see its details here.</p>
+
+      <div class="event-box" id="event1">
+        <h2>Intro to Web Development</h2>
+        <p><strong>Date:</strong> 10 January 2027</p>
+        <p><strong>Time:</strong> 11:00 AM</p>
+        <p><strong>Location:</strong> Computer Lab 2</p>
+        <p>A hands-on workshop that covers HTML, CSS and the basics of building your first web page.</p>
+        <ul>
+          <li>Bring your own laptop</li>
+          <li>No previous experience needed</li>
+        </ul>
+        <a class="btn btn-primary" href="register.html">Register</a>
+      </div>
+
+      <div class="event-box" id="event2">
+        <h2>Career Talk</h2>
+        <p><strong>Date:</strong> 24 January 2027</p>
+        <p><strong>Time:</strong> 1:00 PM</p>
+        <p><strong>Location:</strong> Main Hall</p>
+        <p>Learn how to prepare your CV, find internships and take your first steps in the job market.</p>
+        <ul>
+          <li>Open to all years</li>
+          <li>Questions and answers at the end</li>
+        </ul>
+        <a class="btn btn-primary" href="register.html">Register</a>
+      </div>
+
+      <div class="event-box" id="event3">
+        <h2>Programming Contest</h2>
+        <p><strong>Date:</strong> 7 February 2027</p>
+        <p><strong>Time:</strong> 10:00 AM</p>
+        <p><strong>Location:</strong> Computer Lab 1</p>
+        <p>Solve problems against the clock, alone or in a team. Prizes for the top three.</p>
+        <ul>
+          <li>Teams of up to 3 students</li>
+          <li>Any programming language</li>
+        </ul>
+        <a class="btn btn-primary" href="register.html">Register</a>
+      </div>
+
+      <div class="event-box" id="event4">
+        <h2>Club Social Day</h2>
+        <p><strong>Date:</strong> 7 March 2027</p>
+        <p><strong>Time:</strong> 3:00 PM</p>
+        <p><strong>Location:</strong> University Garden</p>
+        <p>Games, food and a chance to meet the club members and the committees.</p>
+        <ul>
+          <li>Open to everyone</li>
+          <li>Games and activities</li>
+        </ul>
+        <a class="btn btn-primary" href="register.html">Register</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        Borg El Arab Technological University (BATU) is a public university in
+        Borg El Arab City, Alexandria, Egypt, focused on applied and technical education.
+      </p>
+      <p>&copy; 2026 Student Club</p>
+    </footer>
+
+    <!-- Bootstrap JS: only used to open and close the menu on phones -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

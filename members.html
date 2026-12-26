@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Members - University Club</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Club Portal</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="committees.html">Committees</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="event-details.html">Event Details</a></li>
+          <li class="nav-item"><a class="nav-link active" href="members.html">Members</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-light border-bottom py-5 text-center">
+    <div class="container">
+      <h1 class="fw-bold">Club Members</h1>
+      <p class="text-muted mb-0">Meet the students leading and contributing to our committees.</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Search & Filter Controls -->
+    <div class="row g-3 mb-4">
+      <div class="col-md-8">
+        <input type="text" id="memberSearch" class="form-control" placeholder="Search member by name or role..." />
+      </div>
+      <div class="col-md-4">
+        <select id="committeeFilter" class="form-select">
+          <option value="all">All Committees</option>
+          <option value="Technical">Technical</option>
+          <option value="Media">Media</option>
+          <option value="Organization">Organization</option>
+          <option value="PR">PR</option>
+          <option value="HR">HR</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Members Grid -->
+    <div class="row g-4" id="membersGrid">
+      <div class="col-sm-6 col-lg-4 member-item" data-committee="Technical" data-name="Ezzat Abdel Rafea team lead web development">
+        <div class="card h-100 shadow-sm text-center p-3">
+          <img src="image/channels10_profile.jpg" class="rounded-circle mx-auto mb-3" alt="Omar Hassan" style="width: 95px; height: 95px; object-fit: cover;" />
+          <h5 class="card-title mb-1">Ezzat Abdel Rafea</h5>
+          <p class="text-muted small mb-2">Technical Head • Level 3</p>
+          <span class="badge bg-primary mx-auto">Technical</span>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 member-item" data-committee="Media" data-name="Mohammed Ebrahim graphic designer photographer">
+        <div class="card h-100 shadow-sm text-center p-3">
+          <img src="image/channels11_profile.jpg" class="rounded-circle mx-auto mb-3" alt="Salma Adel" style="width: 95px; height: 95px; object-fit: cover;" />
+          <h5 class="card-title mb-1">Mohammed Ebrahim</h5>
+          <p class="text-muted small mb-2">Media Coordinator • Level 2</p>
+          <span class="badge bg-info text-dark mx-auto">Media</span>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 member-item" data-committee="Organization" data-name="karim Wael event planner logistics">
+        <div class="card h-100 shadow-sm text-center p-3">
+          <img src="image/channels12_profile.jpg" class="rounded-circle mx-auto mb-3" alt="Karim Mostafa" style="width: 95px; height: 95px; object-fit: cover;" />
+          <h5 class="card-title mb-1">Karim Wael</h5>
+          <p class="text-muted small mb-2">Operations Lead • Level 3</p>
+          <span class="badge bg-success mx-auto">Organization</span>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 member-item" data-committee="PR" data-name="kaream mohammed public relations speaker">
+        <div class="card h-100 shadow-sm text-center p-3">
+          <img src="image/channels13_profile.jpg" class="rounded-circle mx-auto mb-3" alt="Nourhan Tarek" style="width: 95px; height: 95px; object-fit: cover;" />
+          <h5 class="card-title mb-1">kaream mohammed</h5>
+          <p class="text-muted small mb-2">PR Specialist • Level 2</p>
+          <span class="badge bg-warning text-dark mx-auto">PR</span>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 member-item" data-committee="HR" data-name="mohammed hamada hr member affairs">
+        <div class="card h-100 shadow-sm text-center p-3">
+          <img src="image/channels14_profile.jpg" class="rounded-circle mx-auto mb-3" alt="Youssef Mahmoud" style="width: 95px; height: 95px; object-fit: cover;" />
+          <h5 class="card-title mb-1">mohammed hamada</h5>
+          <p class="text-muted small mb-2">HR Member • Level 2</p>
+          <span class="badge bg-secondary mx-auto">HR</span>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 member-item" data-committee="Technical" data-name="Ezzat  frontend developer">
+        <div class="card h-100 shadow-sm text-center p-3">
+          <img src="image/channels15_profile.jpg" class="rounded-circle mx-auto mb-3" alt="Mariam Samir" style="width: 95px; height: 95px; object-fit: cover;" />
+          <h5 class="card-title mb-1">Ezzat</h5>
+          <p class="text-muted small mb-2">Frontend Trainer • Level 3</p>
+          <span class="badge bg-primary mx-auto">Technical</span>
+        </div>
+      </div>
+    </div>
+
+    <p id="noMembersMsg" class="text-center text-muted mt-4 d-none">No matching members found.</p>
+  </main>
+
+  <footer>
+    <p class="mb-0">University Club Portal &copy; 2026 | Web Development I Project</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const searchInput = document.getElementById("memberSearch");
+    const filterSelect = document.getElementById("committeeFilter");
+    const memberItems = document.querySelectorAll(".member-item");
+    const noMembersMsg = document.getElementById("noMembersMsg");
+
+    function filterMembers() {
+      const query = searchInput.value.trim().toLowerCase();
+      const selectedCommittee = filterSelect.value;
+      let visibleCount = 0;
+
+      memberItems.forEach((item) => {
+        const name = item.dataset.name.toLowerCase();
+        const committee = item.dataset.committee;
+        const matchesQuery = name.includes(query);
+        const matchesCommittee = selectedCommittee === "all" || committee === selectedCommittee;
+
+        if (matchesQuery && matchesCommittee) {
+          item.classList.remove("d-none");
+          visibleCount++;
+        } else {
+          item.classList.add("d-none");
+        }
+      });
+
+      noMembersMsg.classList.toggle("d-none", visibleCount > 0);
+    }
+
+    searchInput.addEventListener("input", filterMembers);
+    filterSelect.addEventListener("change", filterMembers);
+  </script>
+</body>
+</html>
